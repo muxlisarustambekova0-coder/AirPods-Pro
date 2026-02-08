@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Prosto+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header__nav {
+    background: #282828;
+    padding: 6px 0;
+}
+
+.header__nav .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__box {
+    display: flex;
+    gap: 30px;
+}
+
+.header__logo img {
+    max-width: 100px;
+    width: 100%;
+}
+
+.header__list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.header__link {
+    font-family: "Montserrat";
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+.header_box {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.content {
+    background: url(../images/BG.png) no-repeat center/cover;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header__title {
+    font-family: "Prosto One";
+    font-size: 100px;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 38px;
+}
+.header__button {
+    width: 200px;
+    border-radius: 10px;
+    background: #fff;
+    font-size: 20px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    color: #171718;
+    padding: 14px;
+}
+.product {
+    background: #151515;
+}
+.product .container{
+    padding: 30px 0 55px;
+}
+.product__box {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.product__text {
+    font-size: 22px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    line-height: 100%;
+    color: #fff;
+    width: 538px;
+}
+.product__box img {
+    width: 552px;
+}
+.product__box2 {
+    display: flex;
+    align-items: center;
+    gap: 87px;
+}
+.product__box2 img {
+    width: 457px;
+}
+.product__text2 {
+    font-size: 22px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    line-height: 100%;
+    color: #fff;
+    width: 540px;
+}
+.product__box3 {
+    display: flex;
+    align-items: center;
+
+}
+.product__text3 {
+    font-size: 20px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #fff;
+    text-align: end;
+    width: 333px;
+}
+.product__textt3 {
+    font-size: 20px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #fff;
+    width: 333px;
+}
+.product__box3 img {
+    width: 268px;
+}
+.nmadr {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+.line {
+    width: 61px;
+    height: 2px;
+    background-color: #fff;
+}
+.product__box4 {
+    display: flex;
+    justify-content: space-between;
+}
+.product__nmadur {
+    width: 255px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 6px;
+}
+.product__title {
+    font-size: 20px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #000;
+    text-align: center;
+    padding: 15px 0 10px;
+}
+.product__nmadur-text {
+    font-size: 14px;
+    font-family: "Montserrat";
+    font-weight: 400;
+    color: #000;
+    padding: 10px 0 20px;
+}
+.product__nmadur-button {
+    width: 161px;
+    background: #151515;
+    font-size: 16px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #fff;
+    padding: 7px 57px;
+    margin-bottom: 15px;
+
+}
+.footer {
+    background: #282828;   
+}
+.footer__box {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px;
+}
+.header__logo img {
+    max-width: 100px;
+    width: 100%;
+    align-items: center;
+}
+.footer__list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.footer__link {
+    font-family: "Montserrat";
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+.footer__boxx {
+    display: flex;
+    gap: 30px;
+}
